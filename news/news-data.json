@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-11-29T00:24:27.905Z",
+  "lastUpdated": "2026-11-29T08:34:33.918Z",
   "articles": [
+    {
+      "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
+      "description": "&lt;p&gt;Campaigners say drop in climate finance calls into question UK goal of protecting 30% of land and sea by 2030&lt;/p&gt;&lt;p&gt;A fund set up...",
+      "link": "https://www.theguardian.com/environment/2026/nov/29/blue-planet-fund-honouring-david-attenborough-appears-cut",
+      "pubDate": "Sun, 29 Nov 2026 08:00:04 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/2a84bce99e56f1e7db5bbc289d4113bd16ea68c2/0_0_3360_2688/master/3360.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c2a18d76741e7c962b8e152bb3df6d34"
+    },
     {
       "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
       "description": "&lt;p&gt;Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain&lt;/p&gt;&lt;p&gt;Rivers ov...",
@@ -171,15 +180,6 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/b2b2564f0b22b48d1db251eafb21a222e021cacd/481_0_7209_5768/master/7209.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c8bca4708df1d9ac9eddfd1ee63d5ce0"
-    },
-    {
-      "title": "New satellite data shows how fast some African cities are sinking",
-      "description": "Cities including Lagos and Alexandria are sinking faster than previously thought, a new study shows....",
-      "link": "https://www.bbc.co.uk/news/articles/cq074p95z4llo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 27 Nov 2026 19:03:18 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
     }
   ]
 }
