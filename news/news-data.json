@@ -1,6 +1,78 @@
 {
-  "lastUpdated": "2026-11-29T08:34:33.918Z",
+  "lastUpdated": "2026-11-29T17:38:31.873Z",
   "articles": [
+    {
+      "title": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
+      "description": "&lt;p&gt;Farmers are calling for review of any more returns of the rodent to the wild due to cases of bovine tuberculosis&lt;/p&gt;&lt;p&gt;The releas...",
+      "link": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
+      "pubDate": "Sun, 29 Nov 2026 17:04:41 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/b523449e84add986702e527aa13040a57af57471/1478_696_1891_1513/master/1891.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=94982536c0e49d4ed6a9bb2d38d333ca"
+    },
+    {
+      "title": "Flood risk and travel warning as heavy rain to hit Scotland",
+      "description": "The Met Office has issued a warning stretching from the southern coast to the Highlands which comes into force overnight....",
+      "link": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 29 Nov 2026 15:53:06 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+      "description": "&lt;p&gt;Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster&lt;/p&g...",
+      "link": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+      "pubDate": "Sun, 29 Nov 2026 15:00:12 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/f2336716abcdde4f151c4a31f3c1ea3fb4611a46/500_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2ea1cb2cc207e7effa9c0449a03a01db"
+    },
+    {
+      "title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+      "description": "&lt;p&gt;Regional communities fear they will pay price of urban datacentre backlash, with proposals including a hyperscale campus 370km south of Kathe...",
+      "link": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+      "pubDate": "Sun, 29 Nov 2026 14:00:13 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/267fc4586e61640e75f202191e8e14ffe3f1d383/362_0_3333_2667/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=254fee2f9dd37db6ce10dfad30dc7d79"
+    },
+    {
+      "title": "How the bipartisan permitting bill could drive up natural gas exports",
+      "description": "The legislation is expected to accelerate pipeline buildout and lock in future LNG projects, climate advocates warn....",
+      "link": "https://grist.org/energy/how-the-bipartisan-permitting-bill-could-drive-up-natural-gas-exports/",
+      "pubDate": "Sun, 29 Nov 2026 14:00:00 +0000",
+      "sourceName": "grist.org",
+      "author": "",
+      "image": "https://grist.org/wp-content/uploads/2026/11/baaja-faq.jpg?quality=75&#038;strip=all&#038;w=768"
+    },
+    {
+      "title": "Blue Planet III shows thriving bluefin tuna",
+      "description": "Marine scientist says it \"doesn't get better\" than advising the Blue Planet III team....",
+      "link": "https://www.bbc.co.uk/news/videos/cmewvnnwrrwxo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 29 Nov 2026 12:31:23 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "The stone that helped Darwin study earthworms",
+      "description": "A stone is hidden at Leith Hill that helped Charles Darwin prove a theory about earthworms....",
+      "link": "https://www.bbc.co.uk/news/articles/c60mdlv0zevro?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 29 Nov 2026 11:31:19 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "What’s Bringing Tropical Sea Turtle Nests North?",
+      "description": "In May, on a dark stretch of beach on the Atlantic coast of Florida, Bo Huff came upon a sea turtle doing something seemingly normal. A moment later, ...",
+      "link": "https://insideclimatenews.org/news/29112026/olive-ridley-sea-turtles-nesting-north/",
+      "pubDate": "Sun, 29 Nov 2026 10:00:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
     {
       "title": "Blue Planet fund honouring David Attenborough appears to be cut by £200m",
       "description": "&lt;p&gt;Campaigners say drop in climate finance calls into question UK goal of protecting 30% of land and sea by 2030&lt;/p&gt;&lt;p&gt;A fund set up...",
@@ -9,15 +81,6 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/2a84bce99e56f1e7db5bbc289d4113bd16ea68c2/0_0_3360_2688/master/3360.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c2a18d76741e7c962b8e152bb3df6d34"
-    },
-    {
-      "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
-      "description": "&lt;p&gt;Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain&lt;/p&gt;&lt;p&gt;Rivers ov...",
-      "link": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
-      "pubDate": "Sat, 28 Nov 2026 21:47:53 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/40a4ae9535efbf4e2e92828a92fd318c8de2bbaf/315_0_3177_2542/master/3177.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b94ff5c87091037211c992dee3e2af2f"
     },
     {
       "title": "No elevated lead levels in drinking water following Iowa explosion, EPA finds",
@@ -54,15 +117,6 @@
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Google told to cease building Belgian datacentre over lack of planning permit",
-      "description": "&lt;p&gt;Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved&lt;/p&gt;&lt;p&gt;Belgian authorit...",
-      "link": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-      "pubDate": "Sat, 28 Nov 2026 17:09:41 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/53fa79a19abbefe201798e60613aa1864cc000e7/0_0_3360_2688/master/3360.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a7db4ce91794fea20a5cd3b0263dedc4"
     },
     {
       "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
@@ -126,60 +180,6 @@
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Viaduct gardens vision on show as group gets access",
-      "description": "Plans to create five community garden spaces on a disused viaduct in Leamington have been published....",
-      "link": "https://www.bbc.co.uk/news/articles/cw4gnd2gkmzko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 28 Nov 2026 07:22:22 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Stunted sprouts: heatwaves and drought take toll on festive vegetable",
-      "description": "&lt;p&gt;The Christmas staple is smaller this year after a hot, dry summer hit the water-loving – but versatile – brassica&lt;/p&gt;&lt;p&gt;They are ...",
-      "link": "https://www.theguardian.com/business/2026/nov/28/sprouts-smaller-than-usual-heatwaves-drought-festive-vegetable",
-      "pubDate": "Sat, 28 Nov 2026 06:00:34 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/60e5c88dc6e8b92522341cef05d9996c4212e6a8/0_309_2142_1714/master/2142.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6154beea9d0f8bcb2042e6bf4edaace7"
-    },
-    {
-      "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-      "description": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain....",
-      "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 28 Nov 2026 01:55:33 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-      "description": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact....",
-      "link": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 27 Nov 2026 20:34:45 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Capsized tanker carrying 7,000 tonnes of diesel to be towed away from Ibiza",
-      "description": "There are fears of a major oil spillage off Ibiza but the ship's fuel tanks are so far intact....",
-      "link": "https://www.bbc.co.uk/news/articles/cvrlgz6g0ekgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 27 Nov 2026 20:34:45 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "The US army just detonated a poison bomb over Iowa | Steven Donziger",
-      "description": "&lt;p&gt;The shocking situation in Iowa is a metaphor for much of what is wrong with the United States&lt;/p&gt;&lt;p&gt;There’s no way to hide it: th...",
-      "link": "https://www.theguardian.com/commentisfree/2026/nov/27/army-lead-poison-bomb-iowa",
-      "pubDate": "Fri, 27 Nov 2026 19:30:18 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/b2b2564f0b22b48d1db251eafb21a222e021cacd/481_0_7209_5768/master/7209.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c8bca4708df1d9ac9eddfd1ee63d5ce0"
     }
   ]
 }
