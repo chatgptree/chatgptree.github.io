@@ -1,6 +1,42 @@
 {
-  "lastUpdated": "2026-12-05T23:08:52.686Z",
+  "lastUpdated": "2026-12-06T07:10:27.029Z",
   "articles": [
+    {
+      "title": "Rare butterfly's future 'can't be taken for granted'",
+      "description": "Experts warn the survival of Britain's swallowtail butterfly is under threat....",
+      "link": "https://www.bbc.co.uk/news/articles/cvkg5lpgwnwxo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 06 Dec 2026 06:30:24 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Zoo 'delighted' to announce birth of cheetah cubs",
+      "description": "The as-yet unnamed brothers are welcomed by mum Jetts and dad Apollo....",
+      "link": "https://www.bbc.co.uk/news/videos/cmgred8qwng4o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 06 Dec 2026 06:29:25 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "'An extraordinary year' for UK weather",
+      "description": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal....",
+      "link": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 06 Dec 2026 06:25:01 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Five celestial events to look out for this winter",
+      "description": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter....",
+      "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 06 Dec 2026 00:49:54 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
     {
       "title": "Meet the goats soft-launching Scottish-grown cashmere",
       "description": "A herd of goats on an Angus farm is helping bring Scottish-grown cashmere back to life....",
@@ -144,42 +180,6 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/51bbff01c0d0050c27043680bd3a95d23f234538/92_0_5085_4069/master/5085.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=310b39d905b9d82e776b9bb7f35ae7b6"
-    },
-    {
-      "title": "Dolphin sightings off west coast of Scotland reach record levels",
-      "description": "Sightings of common dolphins in Scotland are 80 times higher than when monitoring began in 2003....",
-      "link": "https://www.bbc.co.uk/news/articles/cxnv4g5n9qd9o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 11:56:19 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "'I can't go home', Nepal flood survivor recalls",
-      "description": "Laxmi Pandey told BBC Verify she believed she would die as floodwaters swept around her family's home....",
-      "link": "https://www.bbc.co.uk/news/videos/cj5y15zz9kp2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 11:37:49 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Dolphin sightings hit record levels off west coast of Scotland",
-      "description": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the...",
-      "link": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 11:36:23 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Dolphin sightings hit record levels off west coast of Scotland",
-      "description": "Common dolphins are also now the most frequently recorded cetacean – the collective name for whales, dolphins and porpoise - for the first time in the...",
-      "link": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 04 Dec 2026 11:36:23 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
     }
   ]
 }
