@@ -1,23 +1,140 @@
 {
-  "lastUpdated": "2026-12-16T01:02:12.609Z",
+  "lastUpdated": "2026-12-16T12:19:31.012Z",
   "articles": [
     {
-      "title": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-      "description": "&lt;p&gt;Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health ef...",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects",
-      "pubDate": "Tue, 15 Dec 2026 22:06:06 GMT",
+      "title": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+      "description": "&lt;p&gt;At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhou...",
+      "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+      "pubDate": "Wed, 16 Dec 2026 11:01:36 GMT",
       "sourceName": "theguardian.com",
       "author": "",
-      "image": "https://i.guim.co.uk/img/media/2aef21bacf19ef8940d11aec8e78ea68336e321a/1620_1112_5288_4232/master/5288.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e28fcea6e7f25771e573fb9bbeb77313"
+      "image": "https://i.guim.co.uk/img/media/9975a179887b4f45b8facbe7d96f408e7235b509/440_0_4400_3520/master/4400.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c5eb9c266a2f368fca5a507ff59436c0"
     },
     {
-      "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
-      "description": "&lt;p&gt;Species once numbered in the hundreds of thousands and found in western Canada and Alaska is now globally extinct&lt;/p&gt;&lt;p&gt;The Eskim...",
-      "link": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
-      "pubDate": "Tue, 15 Dec 2026 17:31:49 GMT",
+      "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
+      "description": "&lt;p&gt;Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’&lt;/p&g...",
+      "link": "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
+      "pubDate": "Wed, 16 Dec 2026 11:00:36 GMT",
       "sourceName": "theguardian.com",
       "author": "",
-      "image": "https://i.guim.co.uk/img/media/3ab5b8427a23fa04527f90ab3c458bbfe990262e/0_0_1333_1066/master/1333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=95171ce1730e98c348ff08aa6cc8ac5d"
+      "image": "https://i.guim.co.uk/img/media/1aca9f7812c3324ffcc5036085b698ddb31ba44b/87_0_3333_2667/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=40b6be91e06c408e42ac7442ee329732"
+    },
+    {
+      "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
+      "description": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal in...",
+      "link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
+      "pubDate": "Wed, 16 Dec 2026 10:00:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn&#8217;t Know.",
+      "description": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jeffers...",
+      "link": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
+      "pubDate": "Wed, 16 Dec 2026 09:55:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "The Loophole Fueling Overfishing and Crew Abuse At Sea",
+      "description": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections. A world away from...",
+      "link": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
+      "pubDate": "Wed, 16 Dec 2026 09:50:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "10 feet below grade",
+      "description": "Known as the Jewel Streets, this tiny New York City enclave was built atop marsh and meadowland. The city wants to help it adapt to climate change, bu...",
+      "link": "https://grist.org/extreme-weather/10-feet-below-grade/",
+      "pubDate": "Wed, 16 Dec 2026 09:45:00 +0000",
+      "sourceName": "grist.org",
+      "author": "",
+      "image": "https://grist.org/wp-content/uploads/2026/12/The-Hole-04.jpg"
+    },
+    {
+      "title": "As Yukon salmon decline, mercury risks rise for Alaska Native communities",
+      "description": "As salmon grow scarcer, Indigenous communities are turning to other fish that can contain far more mercury, especially as the permafrost thaws....",
+      "link": "https://grist.org/indigenous/as-yukon-salmon-decline-mercury-risks-rise-for-alaska-native-communities/",
+      "pubDate": "Wed, 16 Dec 2026 09:15:00 +0000",
+      "sourceName": "grist.org",
+      "author": "",
+      "image": "https://grist.org/wp-content/uploads/2023/11/salmon_merged-3.jpg?quality=75&#038;strip=all&#038;w=768"
+    },
+    {
+      "title": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
+      "description": "&lt;p&gt;Warning comes as climate breakdown and cyber-attacks pose serious and growing risks to food security&lt;/p&gt;&lt;p&gt;MPs say they are “deep...",
+      "link": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
+      "pubDate": "Wed, 16 Dec 2026 07:00:31 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/6fe891da65afc988293acca601cda193a4f9e8ce/615_0_3744_2995/master/3744.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=18a8845e9288a590dbf588dbfdea1861"
+    },
+    {
+      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+      "description": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)....",
+      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 16 Dec 2026 06:21:05 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "description": "&lt;p&gt;Guardian analysis of fire maps and satellite imagery reveals how protected ecosystems across the continent are under threat from larger, more...",
+      "link": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "pubDate": "Wed, 16 Dec 2026 05:00:30 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/9318400917cced745d980ef34d313e3b00057962/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=16b3dc8a9de51c46c77e2e5216fef710"
+    },
+    {
+      "title": "Warning about men’s fertility found in zebrafish study, say scientists",
+      "description": "&lt;p&gt;Male fish that share key DNA with humans can become sterile in heatwaves, researchers find&lt;/p&gt;&lt;p&gt;Heatwaves can render male zebraf...",
+      "link": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+      "pubDate": "Wed, 16 Dec 2026 05:00:29 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/12eefc1b638ac407d88b9a0b4182d4eea893da29/163_0_3296_2637/master/3296.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7935e95c2dbb5e1fa94ed3c7c6625290"
+    },
+    {
+      "title": "Amogy to Pilot Ammonia-to-Power Solution in Singapore, Supported by Equinix Funding",
+      "description": "Pilot on Jurong Island in Singapore to deliver ammonia-based hydrogen power, with operation targeting 2028  Amogy, a provider of mature, scalable, and...",
+      "link": "https://econews.com.au/amogy-to-pilot-ammonia-to-power-solution-in-singapore-supported-by-equinix-funding/",
+      "pubDate": "Wed, 16 Dec 2026 00:53:13 +0000",
+      "sourceName": "econews.com.au",
+      "author": "",
+      "image": "https://s.w.org/images/core/emoji/16.0.1/72x72/2122.png"
+    },
+    {
+      "title": "NESPRESSO MAKES CAPSULE RECYCLING MORE ACCESSIBLE  WITH OVER 100 COLLECTION POINTS AT THE GOOD GUYS",
+      "description": "Nespresso has today announced that dedicated coffee capsule recycling collection points have rolled out at The Good Guys in over 100 stores across Aus...",
+      "link": "https://econews.com.au/nespresso-makes-capsule-recycling-more-accessible-with-over-100-collection-points-at-the-good-guys/",
+      "pubDate": "Wed, 16 Dec 2026 00:50:03 +0000",
+      "sourceName": "econews.com.au",
+      "author": "",
+      "image": "https://s.w.org/images/core/emoji/16.0.1/72x72/2122.png"
+    },
+    {
+      "title": "Using satellites and traditional knowledge to map nature’s grocery store",
+      "description": "The study focused on developing more extensive and accurate mapping of the Daly River catchment in the Northern Territory. Picture: Porni Mollick Char...",
+      "link": "https://econews.com.au/using-satellites-and-traditional-knowledge-to-map-natures-grocery-store/",
+      "pubDate": "Wed, 16 Dec 2026 00:46:33 +0000",
+      "sourceName": "econews.com.au",
+      "author": "",
+      "image": "https://www.ecovoice.com.au/wp-content/uploads/2026/01/CDU-logo.png"
+    },
+    {
+      "title": "Community Bike Hub keeps wheels turning and bikes out of landfill",
+      "description": "The Bike Recycle Hub’s volunteer driver filling their car with recycled bikes. Greater Western Water Greater Western Water’s (GWW) Thriving Communitie...",
+      "link": "https://econews.com.au/community-bike-hub-keeps-wheels-turning-and-bikes-out-of-landfill/",
+      "pubDate": "Wed, 16 Dec 2026 00:42:34 +0000",
+      "sourceName": "econews.com.au",
+      "author": "",
+      "image": "https://www.ecovoice.com.au/wp-content/uploads/2026/12/unnamed-40.png"
     },
     {
       "title": "Europe votes to develop independent astronaut programme",
@@ -56,127 +173,10 @@
       "image": "https://i.guim.co.uk/img/media/b25df0ea5a5ee053549ecada13ef64fd06ff1c35/0_307_2101_1681/master/2101.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bc2fa3172d88b49bf5eb677ce1df34c2"
     },
     {
-      "title": "Guardian telethon helps push charity appeal donations beyond £250,000",
-      "description": "&lt;p&gt;Readers call team of journalists with donations to help poorer communities devastated by floods, drought and fires&lt;/p&gt;&lt;ul&gt;&lt;li&...",
-      "link": "https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations",
-      "pubDate": "Tue, 15 Dec 2026 15:01:38 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/b0c0f49a2dd4d3c0d5641709f5063ed0e7dcccbb/298_0_4873_3898/master/4873.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0bf59e11c498d2b9d0848ee1c496902f"
-    },
-    {
       "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
       "description": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says....",
       "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Tue, 15 Dec 2026 14:10:23 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-      "description": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says....",
-      "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 14:10:23 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
-      "description": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says....",
-      "link": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 14:10:23 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Salmon takes a battering as Australia’s top chefs release sustainable seafood cookbook",
-      "description": "&lt;p&gt;Farmed barramundi, Victorian snapper, red emperor, mussels, coral trout and King George whiting on the menu instead of ‘sickly’ Tasmanian-far...",
-      "link": "https://www.theguardian.com/environment/2026/dec/16/australias-top-chefs-release-anti-salmon-seafood-cookbook-goodfish",
-      "pubDate": "Tue, 15 Dec 2026 14:00:02 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/7d2aa4f2dd87e8fb9ef0aa236965bd79034056c8/1767_0_5584_4472/master/5584.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2ec6b947647a3e18b97b1036a51ab818"
-    },
-    {
-      "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-      "description": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat. ...",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 13:46:54 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "We Can Pull Off Climate Solutions",
-      "description": "The Earth is heating up, species are going extinct and floods and fires are more destructive now than ever before. It can be hard to keep up with all ...",
-      "link": "https://insideclimatenews.org/news/15122026/we-can-pull-off-climate-solutions/",
-      "pubDate": "Tue, 15 Dec 2026 13:30:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Jumbo squid may invade California waters warmed by El Niño",
-      "description": "&lt;p&gt;Scientists near Monterey Bay have spotted at least one large group of the voracious eaters, which can weigh as much as a small person&lt;/p&g...",
-      "link": "https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino",
-      "pubDate": "Tue, 15 Dec 2026 13:00:09 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/189a9fbf914b181d41728930c5475c292e4714ce/0_868_2028_1623/master/2028.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8ddb3c61c6b513b00a4892eb786f663c"
-    },
-    {
-      "title": "In this time of financial crisis, there is a simple way for Britain to save millions. We must focus on it | Minouche Shafik",
-      "description": "&lt;p&gt;We pay dearly for short-termism and cuts on climate, employment, defence and health. Prevention isn’t just better than cure  – it’s vastly ch...",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
-      "pubDate": "Tue, 15 Dec 2026 10:00:18 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/2335682b973a968434c062932f3e827f8e6a8370/513_0_6748_5399/master/6748.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6bf5842ced6faa27bab40053f29e1d78"
-    },
-    {
-      "title": "A Major UN Report Says Land Degradation Is a Threat to Food and Political Security",
-      "description": "A group of independent scientists is sounding an urgent alarm for the planet’s agricultural lands, saying in a major new report that one-quarter of cr...",
-      "link": "https://insideclimatenews.org/news/15122026/land-degradation-threatens-crops/",
-      "pubDate": "Tue, 15 Dec 2026 10:00:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "How Trump’s science cuts rippled across the Great Lakes",
-      "description": "Administration policies reduced staff, slowed monitoring, and delayed research around the region, according to a new report....",
-      "link": "https://grist.org/science/trump-science-cuts-great-lakes/",
-      "pubDate": "Tue, 15 Dec 2026 09:45:00 +0000",
-      "sourceName": "grist.org",
-      "author": "",
-      "image": "https://grist.org/wp-content/uploads/2026/12/noaa-michigan.jpg"
-    },
-    {
-      "title": "First area opens in nature reserve expansion project",
-      "description": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints....",
-      "link": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 06:11:26 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "description": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s....",
-      "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 04:14:31 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-      "description": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s....",
-      "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 15 Dec 2026 04:14:31 GMT",
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
