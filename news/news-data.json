@@ -1,8 +1,107 @@
 {
-  "lastUpdated": "2026-12-17T02:12:50.011Z",
+  "lastUpdated": "2026-12-17T09:36:16.133Z",
   "articles": [
     {
-      "title": "2026 will be warmest year ever for UK, Met Office says",
+      "title": "30 years later, Kim Stanley Robinson reflects on his ‘Mars’ trilogy",
+      "description": "The acclaimed series begins in December 2026. In the real world, we aren’t colonizing Mars — but other themes from the books are still startlingly rel...",
+      "link": "https://grist.org/culture/30-years-later-kim-stanley-robinson-reflects-on-his-mars-trilogy/",
+      "pubDate": "Thu, 17 Dec 2026 09:30:00 +0000",
+      "sourceName": "grist.org",
+      "author": "",
+      "image": "https://grist.org/wp-content/uploads/2026/12/mars-trilogy-divider-red.png"
+    },
+    {
+      "title": "The deadly pollution behind American’s data center boom, in 4 charts",
+      "description": "You don’t have to live near a data center for it to make you sick....",
+      "link": "https://grist.org/energy/the-deadly-pollution-behind-americans-data-center-boom-in-4-charts/",
+      "pubDate": "Thu, 17 Dec 2026 09:15:00 +0000",
+      "sourceName": "grist.org",
+      "author": "",
+      "image": "https://grist.org/wp-content/uploads/2026/12/dcp-fuel-grid-apple-news.png"
+    },
+    {
+      "title": "South Korea wants to ditch coal. It won’t be easy.",
+      "description": "The country unveiled expanded plans to retire its coal plants by 2040 even as geopolitical turmoil and growing electricity demand complicate the trans...",
+      "link": "https://grist.org/climate-energy/south-korea-wants-to-ditch-coal-it-wont-be-easy/",
+      "pubDate": "Thu, 17 Dec 2026 09:00:00 +0000",
+      "sourceName": "grist.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "2026 will be UK's hottest year on record",
+      "description": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years....",
+      "link": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 17 Dec 2026 07:12:25 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "From Banana Picker to Clean Energy Advocate: Why I Believe in Australia’s Future",
+      "description": "Daniel Lanzetta By Daniel Lanzetta, Founder and CEO of Smart Energy Answers  When I arrived in Australia in 2011 as an Italian backpacker, working as ...",
+      "link": "https://econews.com.au/from-banana-picker-to-clean-energy-advocate-why-i-believe-in-australias-future/",
+      "pubDate": "Thu, 17 Dec 2026 06:29:46 +0000",
+      "sourceName": "econews.com.au",
+      "author": "",
+      "image": "https://www.ecovoice.com.au/wp-content/uploads/2026/12/Smart-Energy-Answers-logo.jpg"
+    },
+    {
+      "title": "AirTrunk and European Energy AUSTRALIA progress 650MW of proposed renewable energy AND STORAGE projects in victoria",
+      "description": "Proposed long term agreements would support renewable energy matching for AirTrunk’s proposed MEL3 campus and help progress new wind, solar and batter...",
+      "link": "https://econews.com.au/airtrunk-and-european-energy-australia-progress-650mw-of-proposed-renewable-energy-and-storage-projects-in-victoria/",
+      "pubDate": "Thu, 17 Dec 2026 06:25:32 +0000",
+      "sourceName": "econews.com.au",
+      "author": "",
+      "image": "https://www.ecovoice.com.au/wp-content/uploads/2024/11/Ecovoie-logo-image-1-1024x571.png"
+    },
+    {
+      "title": "Recycling makes cents with Return and Earn",
+      "description": "Darcy Clarkson with a stack of his Return and Earn cans Change is being made in Lake Macquarie’s circular economy, with residents able to cash in on r...",
+      "link": "https://econews.com.au/recycling-makes-cents-with-return-and-earn/",
+      "pubDate": "Thu, 17 Dec 2026 06:20:04 +0000",
+      "sourceName": "econews.com.au",
+      "author": "",
+      "image": "https://www.ecovoice.com.au/wp-content/uploads/2026/12/About-30-new-Return-and-Earn-baskets-are-being-rolled-out-across-Lake-Macquarie-683x1024.jpg"
+    },
+    {
+      "title": "From ocean waste to community action – boat constructed from salvaged marine debris visits Museum",
+      "description": "Project Interrupt – image credit Samuel McLennan Australian National Maritime Museum This summer, visitors to the Australian National Maritime Museum ...",
+      "link": "https://econews.com.au/from-ocean-waste-to-community-action-boat-constructed-from-salvaged-marine-debris-visits-museum/",
+      "pubDate": "Thu, 17 Dec 2026 06:15:58 +0000",
+      "sourceName": "econews.com.au",
+      "author": "",
+      "image": "https://www.ecovoice.com.au/wp-content/uploads/2024/11/Ecovoie-logo-image-1-1024x571.png"
+    },
+    {
+      "title": "Newcastle Airport Takes Out NSW Sustainability Award",
+      "description": "Newcastle Airport Wins in Sustainability at the 2026 NSW Sustainability Awards Newcastle Airport Pty Ltd Newcastle Airport has taken out the Built Env...",
+      "link": "https://econews.com.au/newcastle-airport-takes-out-nsw-sustainability-award/",
+      "pubDate": "Thu, 17 Dec 2026 06:12:28 +0000",
+      "sourceName": "econews.com.au",
+      "author": "",
+      "image": "https://www.ecovoice.com.au/wp-content/uploads/2024/11/Ecovoie-logo-image-1-1024x571.png"
+    },
+    {
+      "title": "‘Mini-fracked’ gas could power Yorkshire datacentre despite fracking ban",
+      "description": "&lt;p&gt;Permission granted for ‘proppant squeeze’ in West Newton despite local council voting unanimously against the plans&lt;/p&gt;&lt;p&gt;Permiss...",
+      "link": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban",
+      "pubDate": "Thu, 17 Dec 2026 06:00:06 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/a1b8f523f95918b15b4d223114766031f78c1130/0_252_3212_2568/master/3212.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0e81fc59ba966ab44194338c7129a5cf"
+    },
+    {
+      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+      "description": "&lt;p&gt;Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent &lt;/p&gt;&lt;p&gt;Four Peruv...",
+      "link": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+      "pubDate": "Thu, 17 Dec 2026 05:00:05 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=370be0d366615f25927589490f828ae6"
+    },
+    {
+      "title": "UK to have warmest year on record in 2026, Met Office says",
       "description": "This year is expected to beat the record average annual temperature for the second year in a row....",
       "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 17 Dec 2026 00:51:09 GMT",
@@ -11,7 +110,7 @@
       "image": "../images/header2.jpg"
     },
     {
-      "title": "2026 will be warmest year ever for UK, Met Office says",
+      "title": "UK to have warmest year on record in 2026, Met Office says",
       "description": "This year is expected to beat the record average annual temperature for the second year in a row....",
       "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 17 Dec 2026 00:51:09 GMT",
@@ -81,105 +180,6 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/03845f2fc8b1bdc11f74dcc4a0a7320ad6329ba7/613_0_6146_4918/master/6146.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c70fdbe6ac4c1d3c215727c9e069dc6b"
-    },
-    {
-      "title": "Elevated metal levels found in blood tests of residents near NSW goldmine, sparking calls for investigation",
-      "description": "&lt;p&gt;Cadia community group says ‘we need to identify the source’ after voluntary tests find raised levels of nickel and molybdenum&lt;/p&gt;&lt;ul...",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/17/elevated-metal-levels-found-in-blood-tests-of-residents-near-nsw-goldmine-sparking-calls-for-investigation",
-      "pubDate": "Wed, 16 Dec 2026 14:00:41 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/657663fbc1e5be802d589d7a7a0d47af1ec43e33/296_0_4560_3648/master/4560.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=08cf7926f3986ae750111348426970cf"
-    },
-    {
-      "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-      "description": "&lt;p&gt;At least 130 gas-fired power plants planned to meet AI datacenters’ rising energy needs, potentially releasing 864m tons of greenhouse gas em...",
-      "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-      "pubDate": "Wed, 16 Dec 2026 11:01:36 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/9975a179887b4f45b8facbe7d96f408e7235b509/440_0_4400_3520/master/4400.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c5eb9c266a2f368fca5a507ff59436c0"
-    },
-    {
-      "title": "Tuna sourced from fishery accused of forced labour should have ecolabel suspended, say campaigners",
-      "description": "&lt;p&gt;Unions and rights groups call on the UK’s Marine Stewardship Council to act, saying ‘a blue tick must never hide human rights abuses’&lt;/p&g...",
-      "link": "https://www.theguardian.com/environment/2026/dec/16/msc-tuna-fishers-forced-labour-suspend-certification-unions-urge",
-      "pubDate": "Wed, 16 Dec 2026 11:00:36 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/1aca9f7812c3324ffcc5036085b698ddb31ba44b/87_0_3333_2667/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=40b6be91e06c408e42ac7442ee329732"
-    },
-    {
-      "title": "Sen. Warren Revives $2 Trillion ‘Buy Green’ and ‘Build Green’ Proposals",
-      "description": "As Democrats prepare to take control of Congress in the new year, some climate advocates on Capitol Hill are reviving a push for big direct federal in...",
-      "link": "https://insideclimatenews.org/news/16122026/sen-warren-clean-energy-proposals/",
-      "pubDate": "Wed, 16 Dec 2026 10:00:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn&#8217;t Know.",
-      "description": "The Dam Next Door: Third in a partnership with WBHM and Birmingham Watch about structural stability and safety issues at the Lake Purdy Dam in Jeffers...",
-      "link": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
-      "pubDate": "Wed, 16 Dec 2026 09:55:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
-      "description": "Inside a beachfront Pacific Island resort, teams of global bureaucrats haggled this month over tuna quotas and wildlife protections. A world away from...",
-      "link": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
-      "pubDate": "Wed, 16 Dec 2026 09:50:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "After 60 years of flooding, New York City is finally trying to fix ‘The Hole’",
-      "description": "The city wants to help one tiny enclave, built atop marsh and meadowland, adapt to climate change. But the plan comes at a cost....",
-      "link": "https://grist.org/extreme-weather/10-feet-below-grade/",
-      "pubDate": "Wed, 16 Dec 2026 09:45:00 +0000",
-      "sourceName": "grist.org",
-      "author": "",
-      "image": "https://grist.org/wp-content/uploads/2026/12/The-Hole-04.jpg"
-    },
-    {
-      "title": "As Yukon salmon decline, mercury risks rise for Alaska Native communities",
-      "description": "As salmon grow scarcer, Indigenous communities are turning to other fish that can contain far more mercury, especially as the permafrost thaws....",
-      "link": "https://grist.org/indigenous/as-yukon-salmon-decline-mercury-risks-rise-for-alaska-native-communities/",
-      "pubDate": "Wed, 16 Dec 2026 09:15:00 +0000",
-      "sourceName": "grist.org",
-      "author": "",
-      "image": "https://grist.org/wp-content/uploads/2023/11/salmon_merged-3.jpg?quality=75&#038;strip=all&#038;w=768"
-    },
-    {
-      "title": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-      "description": "&lt;p&gt;Warning comes as climate breakdown and cyber-attacks pose serious and growing risks to food security&lt;/p&gt;&lt;p&gt;MPs say they are “deep...",
-      "link": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-      "pubDate": "Wed, 16 Dec 2026 07:00:31 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/6fe891da65afc988293acca601cda193a4f9e8ce/615_0_3744_2995/master/3744.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=18a8845e9288a590dbf588dbfdea1861"
-    },
-    {
-      "title": "'Deepfake' among 100 new AI terms developed for BSL users",
-      "description": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL)....",
-      "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 16 Dec 2026 06:21:05 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Amogy to Pilot Ammonia-to-Power Solution in Singapore, Supported by Equinix Funding",
-      "description": "Pilot on Jurong Island in Singapore to deliver ammonia-based hydrogen power, with operation targeting 2028  Amogy, a provider of mature, scalable, and...",
-      "link": "https://econews.com.au/amogy-to-pilot-ammonia-to-power-solution-in-singapore-supported-by-equinix-funding/",
-      "pubDate": "Wed, 16 Dec 2026 00:53:13 +0000",
-      "sourceName": "econews.com.au",
-      "author": "",
-      "image": "https://s.w.org/images/core/emoji/16.0.1/72x72/2122.png"
     }
   ]
 }
