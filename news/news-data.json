@@ -1,6 +1,15 @@
 {
-  "lastUpdated": "2026-12-20T14:20:52.661Z",
+  "lastUpdated": "2026-12-20T19:15:42.749Z",
   "articles": [
+    {
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "description": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US....",
+      "link": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 20 Dec 2026 18:20:30 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
     {
       "title": "Could wind and solar reinvigorate this rural Indiana county?",
       "description": "Renewable development could help out struggling farmers and give the local economy a boost, but a restrictive ordinance may stand in the way....",
@@ -171,15 +180,6 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/0aa94c72e36e56d0785c969f08e3e917c8e779b2/139_0_1349_1080/master/1349.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bdf0b53ba6d5999f2ac067878b9e49b5"
-    },
-    {
-      "title": "Divided Arizona Utility Regulators Pass Major Rate Increase Requested by Arizona Public Service",
-      "description": "PHOENIX—The Arizona Corporation Commission voted Thursday to allow Arizona Public Service to raise the rates it charges its roughly 1.4 million custom...",
-      "link": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/",
-      "pubDate": "Fri, 18 Dec 2026 22:11:38 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
     }
   ]
 }
