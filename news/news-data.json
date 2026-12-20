@@ -1,6 +1,51 @@
 {
-  "lastUpdated": "2026-12-20T07:55:08.266Z",
+  "lastUpdated": "2026-12-20T14:20:52.661Z",
   "articles": [
+    {
+      "title": "Could wind and solar reinvigorate this rural Indiana county?",
+      "description": "Renewable development could help out struggling farmers and give the local economy a boost, but a restrictive ordinance may stand in the way....",
+      "link": "https://grist.org/economics/could-wind-and-solar-reinvigorate-this-rural-indiana-county/",
+      "pubDate": "Sun, 20 Dec 2026 14:00:00 +0000",
+      "sourceName": "grist.org",
+      "author": "",
+      "image": "https://grist.org/wp-content/uploads/2026/12/Sized-2-Newton_County_Blanding_40-1_inline.jpg"
+    },
+    {
+      "title": "The world’s most colossal trees have survived it all. Now they face an unprecedented foe",
+      "description": "&lt;p&gt;Can the giant sequoias prevail in an era of megafires?&lt;/p&gt;&lt;p&gt;Giant sequoias are the largest trees in the world by volume. From sm...",
+      "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/20/giant-sequoia-tree-megafires",
+      "pubDate": "Sun, 20 Dec 2026 12:00:11 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/ab6b374907152bd1a21a0b3d0fe7a74c25b0cc81/1168_0_5840_4672/master/5840.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e38b2b550cae4f98b3c92811a4ea9346"
+    },
+    {
+      "title": "The Federal Government Has the Power to Rescue Animals From Abuse. Why Do Officials Rarely Use It?",
+      "description": "It was just after midnight and 5-year-old Havok was dying.&#160; The young beluga whale showed signs of distress for several hours in his tank at a Co...",
+      "link": "https://insideclimatenews.org/news/20122026/federal-regulators-fail-to-enforce-animal-welfare-act/",
+      "pubDate": "Sun, 20 Dec 2026 10:00:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
+      "description": "Oil and gas companies and other industrial plant operators in Texas reported far fewer instances of unpermitted pollution emissions caused by equipmen...",
+      "link": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+      "pubDate": "Sun, 20 Dec 2026 09:55:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+      "description": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley....",
+      "link": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 20 Dec 2026 09:23:15 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
     {
       "title": "Ancient woodland purchase expands nature reserve",
       "description": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\"....",
@@ -9,6 +54,15 @@
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+      "description": "&lt;p&gt;Bill for decommissioning Cumbria site now forecast to cost £190.7bn with completion put back from 2120 to 2145&lt;/p&gt;&lt;p&gt;The cost of ...",
+      "link": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+      "pubDate": "Sun, 20 Dec 2026 07:00:02 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/4722d17bc2d8247d52af0da5b9e2d2e3d7c107fa/19_0_3472_2778/master/3472.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a040eec478917e312205be5de921a461"
     },
     {
       "title": "Kenya’s Ogiek people accuse scientists of ‘robbery’ over study on self-medicating elephants",
@@ -20,6 +74,15 @@
       "image": "https://i.guim.co.uk/img/media/d738a2016cf9aaa057e610d98a498e7b3320e3b3/61_0_1705_1365/master/1705.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b8547c02354636e5bf7d921a9f6c20da"
     },
     {
+      "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+      "description": "&lt;p&gt;Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership&lt;/p&gt;&lt;ul&gt;&lt;li&g...",
+      "link": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "pubDate": "Sun, 20 Dec 2026 03:07:36 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a9ec1122c63adb0bdf28f000444c017f"
+    },
+    {
       "title": "Discovering birdsong's secret language during my painful year",
       "description": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort....",
       "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&amp;at_campaign=rss",
@@ -36,6 +99,15 @@
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
+    },
+    {
+      "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+      "description": "&lt;p&gt;Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this ...",
+      "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "pubDate": "Sat, 19 Dec 2026 23:43:01 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=66f23befeb7da072aa38cd186ab8e067"
     },
     {
       "title": "Wales' longest drought in 20 years comes to an end",
@@ -83,15 +155,6 @@
       "image": "../images/header2.jpg"
     },
     {
-      "title": "Designs sought for new public art trail",
-      "description": "Artists are being invited to submit designs for Jersey Zoo's new public art trail....",
-      "link": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 19 Dec 2026 11:22:34 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
       "title": "Alabama’s Attorney General Is the State’s Utility Ratepayer Advocate—but the State Hasn’t Delivered Required Funding for 13 Years",
       "description": "Wired for Profit: Eighth in a series about Alabama Power’s influence over electric rates, renewable energy, pollution and politics in the Yellowhammer...",
       "link": "https://insideclimatenews.org/news/19122026/alabama-attorney-general-utility-advocate-funding/",
@@ -99,33 +162,6 @@
       "sourceName": "insideclimatenews.org",
       "author": "",
       "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "description": "&lt;p&gt;Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay&lt;/p&gt;&lt;p&gt;A landslide has killed mor...",
-      "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "pubDate": "Sat, 19 Dec 2026 06:49:56 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=69ef1a554613e00e2fc44d16e974d08e"
-    },
-    {
-      "title": "Tell-tail signs: urban fox monitoring app aims to map their comings and goings",
-      "description": "&lt;p&gt;Hannah Usher became fascinated with the animals after moving to London and hopes Fox O’Clock will change their ‘sly’ reputation&lt;/p&gt;&lt;...",
-      "link": "https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map",
-      "pubDate": "Sat, 19 Dec 2026 06:00:30 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/df0c94b41748d1e0bbd561b5452ed57e7f916dda/208_779_1031_825/master/1031.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=08ae3994da15368ccd5ef1a49fa70f04"
-    },
-    {
-      "title": "Country diary: As a vicar, mid-December is the calm before the Christmas storm | Rev Simon Lockett",
-      "description": "&lt;p&gt;&lt;strong&gt;Golden Valley, Herefordshire:&lt;/strong&gt; The last few weeks have been a whirlwind of preparation, before the flurry of serv...",
-      "link": "https://www.theguardian.com/environment/2026/dec/19/country-diary-as-a-vicar-mid-december-is-the-calm-before-the-christmas-storm",
-      "pubDate": "Sat, 19 Dec 2026 05:30:27 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/3f52b02c869322754e98181c247f04075ffff28d/178_0_5355_4284/master/5355.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5c3cb83433cbc0ad8e4b15706d9d378e"
     },
     {
       "title": "Scientists discover first new land mammal in the US for 88 years",
@@ -142,42 +178,6 @@
       "link": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase/",
       "pubDate": "Fri, 18 Dec 2026 22:11:38 +0000",
       "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Commercial Deep-Sea Mining Moves One Step Closer to Reality",
-      "description": "The Trump administration has cleared a first-of-its-kind hurdle to scour the Pacific Ocean seabed for increasingly coveted, metal-rich rocks. The Nati...",
-      "link": "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/",
-      "pubDate": "Fri, 18 Dec 2026 20:11:38 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Congress’ long-awaited farm bill is filled with climate trade-offs",
-      "description": "The legislation invests in climate-resilient agriculture while preserving subsidies for farming practices that contribute to global warming....",
-      "link": "https://grist.org/food-and-agriculture/congress-long-awaited-farm-bill-is-filled-with-climate-tradeoffs/",
-      "pubDate": "Fri, 18 Dec 2026 19:04:40 +0000",
-      "sourceName": "grist.org",
-      "author": "",
-      "image": "https://grist.org/wp-content/uploads/2026/12/GettyImages-1084681850.jpg"
-    },
-    {
-      "title": "Climate Fund of Last Resort Approves First Grants for Developing Nations",
-      "description": "Developing countries have pushed for decades to have wealthy nations help them pay the costs they are facing from climate change. This week marked a h...",
-      "link": "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/",
-      "pubDate": "Fri, 18 Dec 2026 18:11:07 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "At least 21 killed by mudslide in Peruvian Andes",
-      "description": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks....",
-      "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 18 Dec 2026 17:01:26 GMT",
-      "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
     }
