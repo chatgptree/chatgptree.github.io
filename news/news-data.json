@@ -1,6 +1,96 @@
 {
-  "lastUpdated": "2026-12-23T00:20:53.672Z",
+  "lastUpdated": "2026-12-23T07:03:30.788Z",
   "articles": [
+    {
+      "title": "Christmas Eve supermoon set to light up sky",
+      "description": "December’s full Moon, known as the Cold Moon, will reach peak fullness at 01:28 in the morning in the UK on Christmas Eve. ...",
+      "link": "https://www.bbc.co.uk/news/videos/cw62pm50vpl6o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 06:06:07 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+      "description": "&lt;p&gt;Reactivated fault challenges long-held assumptions and offers geologists rare look at how continental rifts form&lt;/p&gt;&lt;p&gt;Ancient co...",
+      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "pubDate": "Wed, 23 Dec 2026 06:00:25 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3305b0499dde39910b8787fb0456e6b0"
+    },
+    {
+      "title": "Mistletoe claims world record for its super-sized genome",
+      "description": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order....",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 06:00:05 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Mistletoe claims world record for its super-sized genome",
+      "description": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order....",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 06:00:05 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Severe weather threatens busy US holiday travel",
+      "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas....",
+      "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 03:45:09 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "EU Lidar Project Nears Its End After 1,000 Hours of Unattended Operation with Lithuanian Optics",
+      "description": "After four years in the Horizon Europe project EULIAA, Altechna has delivered key optics that help compact lidars track winds and temperatures from th...",
+      "link": "https://econews.com.au/eu-lidar-project-nears-its-end-after-1000-hours-of-unattended-operation-with-lithuanian-optics/",
+      "pubDate": "Wed, 23 Dec 2026 02:00:54 +0000",
+      "sourceName": "econews.com.au",
+      "author": "",
+      "image": "https://www.ecovoice.com.au/wp-content/uploads/2026/12/unnamed-44.png"
+    },
+    {
+      "title": "AirTrunk INVESTS A$8 million TO EXPAND western sydney TRADES TRAINING with NECA",
+      "description": "500+ apprenticeships and 2,000+ post-trade places through NECA Training Training focused on data centres, renewable energy and other essential infrast...",
+      "link": "https://econews.com.au/airtrunk-invests-a8-million-to-expand-western-sydney-trades-training-with-neca/",
+      "pubDate": "Wed, 23 Dec 2026 01:54:47 +0000",
+      "sourceName": "econews.com.au",
+      "author": "",
+      "image": "https://www.ecovoice.com.au/wp-content/uploads/2026/12/AirTrunk-Primary-Logo-6-1024x205.png"
+    },
+    {
+      "title": "SpaceX completes first full recovery of Starship rocket",
+      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered....",
+      "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 01:19:18 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "SpaceX completes first full recovery of Starship rocket",
+      "description": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered....",
+      "link": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 23 Dec 2026 01:19:18 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Chile charges Anglo American executives over copper mine river spill",
+      "description": "&lt;p&gt;Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw&lt;/p&gt;&lt;p&gt;Chile h...",
+      "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "pubDate": "Wed, 23 Dec 2026 00:44:34 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e17859165f4e28f2de4d992afd302b8f"
+    },
     {
       "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
       "description": "Look back at some of the most striking photographs sent in by BBC Weather Watchers. ...",
@@ -11,13 +101,13 @@
       "image": "../images/header2.jpg"
     },
     {
-      "title": "Severe weather threatens busy US holiday travel",
-      "description": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas....",
-      "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 23 Dec 2026 00:07:08 GMT",
-      "sourceName": "feeds.bbci.co.uk",
+      "title": "Widespread alarm over US plan to ‘erase’ part of public lands management",
+      "description": "&lt;p&gt;Interior secretary Doug Burgum launches reorganization of frontline agencies managing parks and conservation&lt;/p&gt;&lt;p&gt;Public lands a...",
+      "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+      "pubDate": "Tue, 22 Dec 2026 21:15:51 GMT",
+      "sourceName": "theguardian.com",
       "author": "",
-      "image": "../images/header2.jpg"
+      "image": "https://i.guim.co.uk/img/media/e26a9afad424b5404cf70fdbca2c86c206c81a44/775_0_6203_4964/master/6203.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c9a0ad4daa9d27dcda16b782e4500fd9"
     },
     {
       "title": "SpaceX makes historic double catch of Starship rocket",
@@ -65,118 +155,28 @@
       "image": "../images/header2.jpg"
     },
     {
+      "title": "Tough new rules for water firms could blow £4bn hole in public finances, No 10 told",
+      "description": "&lt;p&gt;Exclusive: Treasury warns liabilities for England and Wales’s water sector will be added to government balance sheet&lt;/p&gt;&lt;p&gt;Greate...",
+      "link": "https://www.theguardian.com/business/2026/dec/22/tough-new-rules-for-water-firms-could-blow-4bn-hole-in-public-finances-no-10-told",
+      "pubDate": "Tue, 22 Dec 2026 18:00:09 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/fd492735e11f254bdc6d943836868202e2d9406b/480_0_4800_3840/master/4800.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=99b1f4a19b52ec6064f9737da69c4954"
+    },
+    {
+      "title": "Vulnerable sea turtle species at risk from microplastics in their eggs",
+      "description": "&lt;p&gt;Eggs of olive ridleys on Panama coast that did not develop contained at least twice as much of the pollutant, research finds&lt;/p&gt;&lt;p&g...",
+      "link": "https://www.theguardian.com/environment/2026/dec/22/sea-turtles-olive-ridley-at-risk-microplastics-eggs",
+      "pubDate": "Tue, 22 Dec 2026 16:53:01 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/23db08975b37f03f3096236f58e07668b21cf000/358_38_1273_1018/master/1273.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=580e5f7153286fa6c30ca44fcb0fdc2a"
+    },
+    {
       "title": "Residents Prevail in Zoning Lawsuit Over $400 Million Liquefied Natural Gas Plant",
       "description": "ROUGEMONT, N.C.— From Helena Moriah Road in southeastern Person County, a mammoth dome gleams on the horizon, as if the rising sun were made of steel....",
       "link": "https://insideclimatenews.org/news/22122026/north-carolina-lng-plant-zoning-lawsuit/",
       "pubDate": "Tue, 22 Dec 2026 16:35:45 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Festive 1p supermarket veg sale causes farmer fury",
-      "description": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs....",
-      "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 15:02:11 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Christmas Eve supermoon to light up UK night sky",
-      "description": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness....",
-      "link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 13:08:24 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Wessex Water faces prosecution over alleged illegal sewage discharges",
-      "description": "&lt;p&gt;Case is the first to come from criminal investigation into suspected widespread sewage dumping by water firms&lt;/p&gt;&lt;p&gt;The Environme...",
-      "link": "https://www.theguardian.com/environment/2026/dec/22/wessex-water-prosecution-alleged-sewage-discharges",
-      "pubDate": "Tue, 22 Dec 2026 13:02:28 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/8188ccf75c330f90df81313a7b3ca58d98e90f3a/1490_443_5883_4708/master/5883.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9f6c82b06762192a6584bfa0a16f017d"
-    },
-    {
-      "title": "Packed in cages, cowering and soiled – the ducks and geese force-fed and fattened for foie gras",
-      "description": "&lt;p&gt;For many, the delicacy is the star of the table at Christmas and new year but the brutal feeding process used to enlarge the birds’ liver is ...",
-      "link": "https://www.theguardian.com/environment/2026/dec/22/ducks-geese-force-fed-foie-gras-cages-cowering-soiled",
-      "pubDate": "Tue, 22 Dec 2026 13:00:05 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/1deb7115583e8cfc010b57ae53faf4ff2ffd9776/433_0_3713_2971/master/3713.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=279cf442b0a4bd19581c17eb2795b6a6"
-    },
-    {
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "description": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats....",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 12:25:25 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-      "description": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats....",
-      "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 12:25:25 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Poultry farms keep offering me a tour and then chickening out. We know what they don’t want me to see, don’t we? | George Monbiot",
-      "description": "&lt;p&gt;If their methods are so sustainable, what do they have to hide from journalists like me? ‘What you can’t see, don’t eat’ – that seems apt adv...",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/22/tour-poultry-farm-chicken-sustainable-environment",
-      "pubDate": "Tue, 22 Dec 2026 12:00:04 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/01652842b9c2b1d3fa57b03802258db0008422dc/300_0_3000_2400/master/3000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=678f6c06820c9558d6bb7d2135fff78b"
-    },
-    {
-      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-      "description": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales....",
-      "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 11:04:36 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "'Extraordinary response' as charity raises £13m to save historic estate",
-      "description": "The Woodland Trust has vowed to 'protect and restore' historic Nannau estate, in Eryri, north Wales....",
-      "link": "https://www.bbc.co.uk/news/articles/c85yy395w999o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 11:04:36 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "How to watch the Ursid meteor shower",
-      "description": "The Ursid meteor shower runs between 17 to 26 December, peaking around 22 December....",
-      "link": "https://www.bbc.co.uk/news/videos/c32l5y4l7kn2o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 22 Dec 2026 10:47:39 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Caught, Sold, Caged, Shipped: How Exotic Animals End Up in the US",
-      "description": "Captive: Twelfth in a series about the wildlife trade. MABARUMA, Guyana—Benedict O’Selmo pulled back the white woven plastic sacking draped over two c...",
-      "link": "https://insideclimatenews.org/news/22122026/exotic-wildlife-trade-from-guyana/",
-      "pubDate": "Tue, 22 Dec 2026 10:00:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Florida Utility Will Continue Burning Coal",
-      "description": "Florida’s second-largest municipal utility will continue burning coal and natural gas and curtail solar energy use under a new plan. The governing boa...",
-      "link": "https://insideclimatenews.org/news/22122026/florida-utility-will-continue-burning-coal/",
-      "pubDate": "Tue, 22 Dec 2026 09:55:00 +0000",
       "sourceName": "insideclimatenews.org",
       "author": "",
       "image": "../images/header2.jpg"
