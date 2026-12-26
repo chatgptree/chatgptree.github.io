@@ -1,6 +1,42 @@
 {
-  "lastUpdated": "2026-12-26T09:43:19.187Z",
+  "lastUpdated": "2026-12-26T16:14:06.313Z",
   "articles": [
+    {
+      "title": "US storm continues to disrupt holiday travel",
+      "description": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning. ...",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 26 Dec 2026 15:12:08 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+      "description": "&lt;p&gt;Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking&lt;/p&gt;&lt;p&gt...",
+      "link": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+      "pubDate": "Sat, 26 Dec 2026 11:00:21 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/bac062193ee849371b05aa92c2e2cf6d0dc7ff69/504_0_5040_4032/master/5040.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=220ef2023f3f034741dcbd1cb22015c5"
+    },
+    {
+      "title": "Florida Is at War with Mosquitoes. Beekeepers Are Worried.",
+      "description": "A helicopter buzzed over Kayla Mabesoone’s house in the coastal community of Hudson in west central Florida, spraying a fine mist of pesticides over h...",
+      "link": "https://insideclimatenews.org/news/26122026/florida-dengue-fever-control-efforts-affecting-honeybees/",
+      "pubDate": "Sat, 26 Dec 2026 10:00:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Local Leaders Are Cheering Chesapeake Pollution Grades. Scientists Say It’s Not So Simple",
+      "description": "Virginia Gov. Abigail Spanberger’s recent election as chair of the Chesapeake Bay Program’s executive council has prompted fresh questions about wheth...",
+      "link": "https://insideclimatenews.org/news/26122026/local-leaders-are-cheering-chesapeake-pollution-grades-scientists-say-its-not-so-simple/",
+      "pubDate": "Sat, 26 Dec 2026 09:55:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
     {
       "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
       "description": "&lt;p&gt;Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean&lt;/p&gt;&lt;ul&g...",
@@ -45,15 +81,6 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=98a9c3250b14b8759ffff9e072417f95"
-    },
-    {
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "description": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far....",
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 25 Dec 2026 21:15:05 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
     },
     {
       "title": "Italian town votes on granting rights to bees as sentient beings in European first",
@@ -150,33 +177,6 @@
       "description": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says....",
       "link": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 24 Dec 2026 21:34:42 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Christmas Eve spacewalk crew encounters ‘repeated problems’ during urgent repair",
-      "description": "The spacewalk meant to replace a faulty pump on the International Space Station (ISS) was derailed by a \"finicky\" connector, Nasa says....",
-      "link": "https://www.bbc.co.uk/news/videos/cm5yyx78dqego?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 21:34:42 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "BBC Inside Science",
-      "description": "We explore the science and near-global impacts of the extreme weather phenomenon El Nino...",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct978s?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 21:00:00 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "description": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump....",
-      "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 20:54:43 GMT",
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
