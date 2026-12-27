@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-27T14:28:39.936Z",
+  "lastUpdated": "2026-12-27T19:36:49.126Z",
   "articles": [
+    {
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "description": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station....",
+      "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 19:07:14 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "US northeast braces for another powerful winter storm",
+      "description": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the regi...",
+      "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 17:48:06 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
     {
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C....",
@@ -162,24 +180,6 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/160_0_5012_4009/master/5012.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aa700615d0eca8eee876ea7cc14f6b75"
-    },
-    {
-      "title": "How Italy’s Operation Red Deer is bringing a ‘special’ species back from the brink of extinction",
-      "description": "&lt;p&gt;The endemic Mesola deer was reduced to just 300 individuals. But a project to establish a wild population in Calabria is showing signs of suc...",
-      "link": "https://www.theguardian.com/environment/2026/dec/26/italy-how-operation-red-deer-bringing-back-endemic-species-rewilding-aoe",
-      "pubDate": "Sat, 26 Dec 2026 06:00:14 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/8c85fa79ad2ffe763d0e2e23516c6e02c71da676/287_187_1367_1093/master/1367.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=90bfd2f190e23cdce479a4001eaab2c3"
-    },
-    {
-      "title": "Labour MPs fear ministers running out of time to ban trail hunting",
-      "description": "&lt;p&gt;Backbenchers voice concerns Andy Burnham does not see issue as priority and will not pass laws on it before election&lt;/p&gt;&lt;p&gt;Labour...",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
-      "pubDate": "Sat, 26 Dec 2026 05:00:13 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=98a9c3250b14b8759ffff9e072417f95"
     }
   ]
 }
