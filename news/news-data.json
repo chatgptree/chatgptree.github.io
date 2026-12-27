@@ -1,6 +1,87 @@
 {
-  "lastUpdated": "2026-12-27T07:01:41.564Z",
+  "lastUpdated": "2026-12-27T14:28:39.936Z",
   "articles": [
+    {
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "description": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C....",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 13:34:38 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Natural return: New Yorkers can now choose to be composted after death",
+      "description": "&lt;p&gt;With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique path&lt;/p&gt;&lt;p&gt;About 150...",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
+      "pubDate": "Sun, 27 Dec 2026 13:00:51 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/8cbff7f059b7d2cc3230e3e781a930e28a7e59f0/1167_1071_3666_2933/master/3666.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6fc34cd44b7af4f209866bb1c8e2ec19"
+    },
+    {
+      "title": "Gold Mines Ran Through It: Restoring Montana’s Ninemile Creek",
+      "description": "MISSOULA, Mont.—The recent history of Montana’s Ninemile Valley is, as with so many other places in the West, one of extraction. In the late 19th cent...",
+      "link": "https://insideclimatenews.org/news/27122026/montana-ninemile-creek-restoration/",
+      "pubDate": "Sun, 27 Dec 2026 10:00:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas",
+      "description": "Read this article in Chinese 阅读本文中文版. Near the banks of the Yellow River in China’s Inner Mongolia, a chemical plant recently began operations that co...",
+      "link": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
+      "pubDate": "Sun, 27 Dec 2026 09:55:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "中国大幅扩产全球最强效温室气体",
+      "description": "Read this article in&#160;English. 在中国内蒙古的黄河岸边，一座化工厂最近刚刚投产。这里生产的气体一旦进入大气，就会改变地球大气的化学组成，影响长达千年。 9月投产这座新工厂位于呼和浩特郊外的一处工业园区，主要产品之一是六氟化硫（SF₆）。这种合成气体是高压电气设备...",
+      "link": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93/",
+      "pubDate": "Sun, 27 Dec 2026 09:50:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "The sky's the limit - what can you do with a school that cost £1?",
+      "description": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery....",
+      "link": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 09:22:35 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "New Manx scheme could pay landowners to help nature",
+      "description": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses....",
+      "link": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 07:17:44 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Beavers and their baby create new wetland habitat",
+      "description": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought....",
+      "link": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 07:14:48 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Rise in rare bird sightings part of climate change",
+      "description": "Egrets, waxwings and spoonbills have been seen in the North East this year....",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sun, 27 Dec 2026 07:08:19 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
     {
       "title": "Can putting away digital screens make for a happier life?",
       "description": "Many UK adults spend more than four hours online a day - should we do something else with that time?...",
@@ -99,87 +180,6 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/b69733c17cf4fc9509f6cc6c7d9736b5b708f034/45_0_3808_3046/master/3808.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=98a9c3250b14b8759ffff9e072417f95"
-    },
-    {
-      "title": "Floating drones use UV light to clear US lakes of dangerous algae",
-      "description": "&lt;p&gt;Algal blooms, exacerbated by climate change and intensive agriculture, usually require toxic chemicals to treat&lt;/p&gt;&lt;p&gt;In a tiny o...",
-      "link": "https://www.theguardian.com/environment/2026/dec/25/great-lakes-algae-drones",
-      "pubDate": "Fri, 25 Dec 2026 12:00:53 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/dc6698bc7f7668e0fc7da2b5ffdfdd936161d275/0_0_1784_1428/master/1784.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6e2b370b25bdb4ce967cecd43aba3c5b"
-    },
-    {
-      "title": "Rare Earths Versus Reindeer",
-      "description": "The throaty grunts and clicking hooves of hundreds of reindeer mingled with the voices of humans herding them in the Northern Sámi language. Powerful ...",
-      "link": "https://insideclimatenews.org/news/25122026/rare-earths-versus-reindeer/",
-      "pubDate": "Fri, 25 Dec 2026 10:00:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs....",
-      "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 25 Dec 2026 09:14:22 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs....",
-      "link": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 25 Dec 2026 09:14:22 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "How the West's new animal arrivals are settling in",
-      "description": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals....",
-      "link": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 25 Dec 2026 08:32:25 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "description": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut....",
-      "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 25 Dec 2026 01:21:15 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "DR Congo floods kill at least 115 in Kinshasa",
-      "description": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say....",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 23:14:26 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island....",
-      "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 22:02:12 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "description": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island....",
-      "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 24 Dec 2026 22:02:12 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
     }
   ]
 }
