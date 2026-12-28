@@ -1,6 +1,87 @@
 {
-  "lastUpdated": "2026-12-28T05:58:14.806Z",
+  "lastUpdated": "2026-12-28T16:17:33.179Z",
   "articles": [
+    {
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "description": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January. ...",
+      "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Mon, 28 Dec 2026 14:16:14 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
+      "description": "&lt;p&gt;Researchers and activists have secured important victories despite a president set on removing protections&lt;/p&gt;&lt;p&gt;Despite a year o...",
+      "link": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
+      "pubDate": "Mon, 28 Dec 2026 13:00:22 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/fd5081d62d4cf197539ebc06ffd9153ee4ca8759/692_0_3847_3078/master/3847.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e7a6eb9a49a7517b91db5f64db21943a"
+    },
+    {
+      "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
+      "description": "&lt;p&gt;Most of the world’s primate populations are in decline, but these monkeys have adapted to life with humans, giving an insight into traits tha...",
+      "link": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
+      "pubDate": "Mon, 28 Dec 2026 13:00:21 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/a7ae6a235069cf914df835070f4d8b2c56e0cd30/0_0_4164_3333/master/4164.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0e33f65574e3c1f13cd498475eaa6f5b"
+    },
+    {
+      "title": "Life Near America’s Deadliest Coal Plant",
+      "description": "Unprotected: Ninth in a series about the Trump administration’s dismantling of environmental safeguards—and the consequences for public health. ST. LO...",
+      "link": "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/",
+      "pubDate": "Mon, 28 Dec 2026 12:40:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
+      "description": "&lt;p&gt;Ministers urged to back scheme that would tackle climate crisis and provide jobs that cannot be filled by AI&lt;/p&gt;&lt;p&gt;When Nina Stub...",
+      "link": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+      "pubDate": "Mon, 28 Dec 2026 12:00:20 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/453f45d47000bd7405cdc734bf801ca2de58d76e/168_0_3333_2668/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=48c23e86d306852e16ad2152cd7806a6"
+    },
+    {
+      "title": "Immigration Crackdown Undermines a $20 Million Bid to Revive Texas Fishery",
+      "description": "The Resistance, Part 4: Diane Wilson, the renowned Texas environmental activist, wanted to help bring back the local oyster industry with $20 million ...",
+      "link": "https://insideclimatenews.org/news/28122026/immigration-crackdown-undermines-a-20-million-bid-to-revive-texas-fishery/",
+      "pubDate": "Mon, 28 Dec 2026 10:15:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+      "description": "&lt;p&gt;People around the world have contended with unprecedented weather events and their fatal effects caused by the climate catastrophe&lt;/p&gt;&...",
+      "link": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+      "pubDate": "Mon, 28 Dec 2026 09:56:40 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/91a483d5ba6d8f592762c799125eb6366c710585/407_0_2877_2302/master/2877.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=32a2aa31dd6ea4bdbb54046bfd1d6540"
+    },
+    {
+      "title": "Rising Groundwater, High Costs Complicate Miami-Dade’s Septic System Overhaul",
+      "description": "When Miami-Dade County launched its effort to replace septic systems with sewer connections in January 2022, the average cost to residents was about $...",
+      "link": "https://insideclimatenews.org/news/28122026/rising-groundwater-high-costs-complicate-miami-dades-septic-system-overhaul/",
+      "pubDate": "Mon, 28 Dec 2026 09:55:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Extreme snowfall kills at least nine in Kashmir region",
+      "description": "&lt;p&gt;Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption&lt;/p&gt;&lt;p&gt;Pe...",
+      "link": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+      "pubDate": "Mon, 28 Dec 2026 09:36:50 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/a773540c6007119e61e9fd71390c60a738241a27/59_0_4883_3906/master/4883.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=faee702b32f437ca311de86d63738d52"
+    },
     {
       "title": "US northeast braces for another powerful winter storm",
       "description": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the regi...",
@@ -99,87 +180,6 @@
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Rise in rare bird sightings part of climate change",
-      "description": "Egrets, waxwings and spoonbills have been seen in the North East this year....",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 07:08:19 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Can putting away digital screens make for a happier life?",
-      "description": "Many UK adults spend more than four hours online a day - should we do something else with that time?...",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sun, 27 Dec 2026 06:38:24 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "First cyclone of the season heads for Queensland as Victoria and SA brace for catastrophic bushfire danger",
-      "description": "&lt;p&gt;Wild, windy and wet weather in south-east of the country eases as fire risks form in South Australia’s east and Victoria’s west&lt;/p&gt;&lt;...",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
-      "pubDate": "Sun, 27 Dec 2026 06:21:25 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/f0a81568df358634b3973d74e8ac08df1a3b8329/261_0_2027_1623/master/2027.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5ddbc2e9584bc480791ef6ccabd1dcf4"
-    },
-    {
-      "title": "US storm continues to disrupt holiday travel",
-      "description": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning. ...",
-      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 26 Dec 2026 15:12:08 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-      "description": "&lt;p&gt;Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking&lt;/p&gt;&lt;p&gt...",
-      "link": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
-      "pubDate": "Sat, 26 Dec 2026 11:00:21 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/bac062193ee849371b05aa92c2e2cf6d0dc7ff69/504_0_5040_4032/master/5040.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=220ef2023f3f034741dcbd1cb22015c5"
-    },
-    {
-      "title": "Florida Is at War with Mosquitoes. Beekeepers Are Worried.",
-      "description": "A helicopter buzzed over Kayla Mabesoone’s house in the coastal community of Hudson in west central Florida, spraying a fine mist of pesticides over h...",
-      "link": "https://insideclimatenews.org/news/26122026/florida-dengue-fever-control-efforts-affecting-honeybees/",
-      "pubDate": "Sat, 26 Dec 2026 10:00:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Local Leaders Are Cheering Chesapeake Pollution Grades. Scientists Say It’s Not So Simple",
-      "description": "Virginia Gov. Abigail Spanberger’s recent election as chair of the Chesapeake Bay Program’s executive council has prompted fresh questions about wheth...",
-      "link": "https://insideclimatenews.org/news/26122026/local-leaders-are-cheering-chesapeake-pollution-grades-scientists-say-its-not-so-simple/",
-      "pubDate": "Sat, 26 Dec 2026 09:55:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
-      "description": "&lt;p&gt;Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean&lt;/p&gt;&lt;ul&g...",
-      "link": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
-      "pubDate": "Sat, 26 Dec 2026 08:00:17 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1505704a0f1560847820ec946fa5eb38"
-    },
-    {
-      "title": "Year in wildlife – in pictures",
-      "description": "&lt;p&gt;We look back over the year’s wildlife photographs, and hand out some much-deserved gongs to brilliant and beautiful creatures around the worl...",
-      "link": "https://www.theguardian.com/environment/gallery/2026/dec/26/year-in-wildlife-in-pictures",
-      "pubDate": "Sat, 26 Dec 2026 08:00:16 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/7be6ba46c5a3d0a7fbb1c7381fd78256c1168460/893_328_3502_2801/master/3502.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dbe29bcfa47f11663f4580bbeee9560f"
     }
   ]
 }
