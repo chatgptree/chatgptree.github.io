@@ -1,6 +1,24 @@
 {
-  "lastUpdated": "2026-12-29T17:07:42.546Z",
+  "lastUpdated": "2026-12-29T23:26:29.657Z",
   "articles": [
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad we...",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 29 Dec 2026 22:06:58 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Flooding and power outages as storms hit US coasts",
+      "description": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel. ...",
+      "link": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Tue, 29 Dec 2026 18:15:14 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
     {
       "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
       "description": "&lt;p&gt;In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year...",
@@ -162,24 +180,6 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/a7ae6a235069cf914df835070f4d8b2c56e0cd30/0_0_4164_3333/master/4164.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0e33f65574e3c1f13cd498475eaa6f5b"
-    },
-    {
-      "title": "Life Near America’s Deadliest Coal Plant",
-      "description": "Unprotected: Ninth in a series about the Trump administration’s dismantling of environmental safeguards—and the consequences for public health. ST. LO...",
-      "link": "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/",
-      "pubDate": "Mon, 28 Dec 2026 12:40:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Immigration Crackdown Undermines a $20 Million Bid to Revive Texas Fishery",
-      "description": "The Resistance, Part 4: Diane Wilson, the renowned Texas environmental activist, wanted to help bring back the local oyster industry with $20 million ...",
-      "link": "https://insideclimatenews.org/news/28122026/immigration-crackdown-undermines-a-20-million-bid-to-revive-texas-fishery/",
-      "pubDate": "Mon, 28 Dec 2026 10:15:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
     }
   ]
 }
