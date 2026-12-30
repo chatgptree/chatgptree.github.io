@@ -1,11 +1,20 @@
 {
-  "lastUpdated": "2026-12-29T23:26:29.657Z",
+  "lastUpdated": "2026-12-30T05:59:53.532Z",
   "articles": [
     {
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+      "description": "&lt;p&gt;Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;...",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+      "pubDate": "Wed, 30 Dec 2026 04:36:50 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=968fbcb410edca7b324be0ed99e7c34b"
+    },
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
       "description": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad we...",
       "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 29 Dec 2026 22:06:58 GMT",
+      "pubDate": "Wed, 30 Dec 2026 02:28:36 GMT",
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
@@ -27,6 +36,15 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=009de0eb58085d0844ee02512d68674c"
+    },
+    {
+      "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
+      "description": "&lt;p&gt;Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residences&lt;/p&gt;&lt;p&gt;A fast-moving brush fire on...",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+      "pubDate": "Tue, 29 Dec 2026 15:40:13 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/911684dd98baf9d11920cf86915301063aeaa291/0_285_1600_1280/master/1600.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9edeb6c035db1695d029d411ebdfbc9b"
     },
     {
       "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
@@ -146,15 +164,6 @@
       "image": "../images/header2.jpg"
     },
     {
-      "title": "Ukraine on track to connect most renewable energy in almost five years",
-      "description": "&lt;p&gt;Country expected to add enough new wind and solar projects to power the equivalent of nearly 2m homes&lt;/p&gt;&lt;p&gt;Ukraine is on track t...",
-      "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
-      "pubDate": "Tue, 29 Dec 2026 06:00:42 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/579cfd43e1451f955bcf0f6d4753433180f76fc8/161_0_3750_3000/master/3750.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a5f9785f8ccdc402e028ad6478e5ca6b"
-    },
-    {
       "title": "'Fireball' meteor shower to end the year and start 2027",
       "description": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January. ...",
       "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&amp;at_campaign=rss",
@@ -171,15 +180,6 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/fd5081d62d4cf197539ebc06ffd9153ee4ca8759/692_0_3847_3078/master/3847.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e7a6eb9a49a7517b91db5f64db21943a"
-    },
-    {
-      "title": "‘Cheeky and clever’: does the rhesus macaque hold the secret of how to thrive in a human world?",
-      "description": "&lt;p&gt;Most of the world’s primate populations are in decline, but these monkeys have adapted to life with humans, giving an insight into traits tha...",
-      "link": "https://www.theguardian.com/environment/2026/dec/28/rhesus-macaques-monkeys-survival-success-cheeky-clever-aoe",
-      "pubDate": "Mon, 28 Dec 2026 13:00:21 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/a7ae6a235069cf914df835070f4d8b2c56e0cd30/0_0_4164_3333/master/4164.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0e33f65574e3c1f13cd498475eaa6f5b"
     }
   ]
 }
