@@ -1,6 +1,42 @@
 {
-  "lastUpdated": "2026-12-30T21:15:46.155Z",
+  "lastUpdated": "2026-12-31T02:25:52.237Z",
   "articles": [
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "description": "It is the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history. ...",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 02:19:56 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "description": "The world's longest managed coastal path is having to be moved inland because of the forces of nature....",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 00:10:50 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "description": "The world's longest managed coastal path is having to be moved inland because of the forces of nature....",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 00:10:50 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "description": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations....",
+      "link": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Wed, 30 Dec 2026 21:31:57 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
     {
       "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
       "description": "&lt;p&gt;Deadly floods, mudslides and costly droughts devastate countries on both sides of the Pacific&lt;/p&gt;&lt;p&gt;Global temperatures have retu...",
@@ -9,15 +45,6 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/920baa04f4ed1b51d2e060403ed85429e53a7a7f/252_0_7560_6048/master/7560.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=34ed64d0d7c1e9945967a7b8850f562d"
-    },
-    {
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "description": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds....",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 30 Dec 2026 18:09:22 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
     },
     {
       "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
@@ -153,33 +180,6 @@
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Flooding and power outages as storms hit US coasts",
-      "description": "Powerful storms pelt the US coasts, toppling trees and power lines, bringing torrential rain and disrupting travel. ...",
-      "link": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Tue, 29 Dec 2026 18:15:14 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
-      "description": "&lt;p&gt;In 90 years since construction began, Highway 1 has battled mudslides, wildfires and coastal erosion. Viability questions linger after a year...",
-      "link": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/california-highway-1-pacific-ocean-future-climate",
-      "pubDate": "Tue, 29 Dec 2026 16:00:04 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/d6f36188581996d339cb74a3e190b22970b1d04b/976_0_3704_2964/master/3704.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=009de0eb58085d0844ee02512d68674c"
-    },
-    {
-      "title": "Brushfire on Hawaii’s Big Island threatens homes and forces evacuations",
-      "description": "&lt;p&gt;Fire that grew overnight expanded to more than 1,000 acres, encroaching on dozens of residences&lt;/p&gt;&lt;p&gt;A fast-moving brushfire on ...",
-      "link": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
-      "pubDate": "Tue, 29 Dec 2026 15:40:13 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/911684dd98baf9d11920cf86915301063aeaa291/0_285_1600_1280/master/1600.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9edeb6c035db1695d029d411ebdfbc9b"
     }
   ]
 }
