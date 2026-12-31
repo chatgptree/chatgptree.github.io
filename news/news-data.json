@@ -1,9 +1,90 @@
 {
-  "lastUpdated": "2026-12-31T02:25:52.237Z",
+  "lastUpdated": "2026-12-31T10:32:35.248Z",
   "articles": [
     {
+      "title": "Blocked GPS, arrests and cancelled dives: how the Russia-Ukraine war is interfering with scientific work at sea",
+      "description": "&lt;p&gt;Incidences of jamming and spoofing are increasingly impeding research in the Baltic, including into chemical munitions dumped during the seco...",
+      "link": "https://www.theguardian.com/environment/2026/dec/31/russia-scientists-baltic-sea-chemical-munitions-gps-interference",
+      "pubDate": "Thu, 31 Dec 2026 10:00:48 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/f05b0ed0b6dc1b16a9608313bc17df7f9fe8ca5d/315_0_2815_2252/master/2815.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=71cbf2ee9e0e4ea786aa749eb58340b4"
+    },
+    {
+      "title": "The Caviar Industry’s Criminal Underbelly",
+      "description": "At first, nothing seemed amiss when researchers from Romania’s state environmental protection agency approved permits to catch endangered sturgeons in...",
+      "link": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/",
+      "pubDate": "Thu, 31 Dec 2026 10:00:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "description": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed....",
+      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 09:34:08 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Wildcats breed in English countryside for first time in more than a century",
+      "description": "&lt;p&gt;Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild&lt;/p&gt;&lt;p&gt;Wildcat...",
+      "link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+      "pubDate": "Thu, 31 Dec 2026 07:00:45 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/54bc10d359b2b498c2a77d95c224445bb1b62d14/0_227_1075_859/master/1075.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=23a4db666de0d6db54819222aa306270"
+    },
+    {
+      "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+      "description": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland....",
+      "link": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 06:52:41 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Astronaut wants to inspire more girls into space",
+      "description": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030. ...",
+      "link": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 06:14:43 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "What hit the headlines in Sussex this year?",
+      "description": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026. ...",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 06:13:34 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "How heatwaves are causing mass fish deaths",
+      "description": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?\n...",
+      "link": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Thu, 31 Dec 2026 06:10:39 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Rock dust could remove millions of tonnes of CO2 from UK every year",
+      "description": "&lt;p&gt;Several field trials are under way to explore potential of enhanced rock weathering for carbon storage&lt;/p&gt;&lt;p&gt;Enhanced rock weathe...",
+      "link": "https://www.theguardian.com/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture",
+      "pubDate": "Thu, 31 Dec 2026 06:00:44 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/f0fe2b1fbd1508484dd6492d030fc617fdcbe635/497_0_5021_4016/master/5021.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a9476ef8496ce02ba95e40d2f2690841"
+    },
+    {
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "description": "It is the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history. ...",
+      "description": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history. ...",
       "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 31 Dec 2026 02:19:56 GMT",
       "sourceName": "feeds.bbci.co.uk",
@@ -96,87 +177,6 @@
       "description": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather....",
       "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Wed, 30 Dec 2026 12:01:59 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "The Environmental Consequences of Desalination in Corpus Christi",
-      "description": "PORT ARANSAS, Texas—The looming dusk calls small crowds and fishermen to Roberts Point Park, the northernmost end of a barrier island that makes a thi...",
-      "link": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
-      "pubDate": "Wed, 30 Dec 2026 10:30:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "New woodland on course for half a million trees",
-      "description": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK....",
-      "link": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 30 Dec 2026 10:19:59 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "How BAAJA Weakens State and Tribal Water Protection Powers",
-      "description": "The recently passed permitting reform bill includes changes to the Clean Water Act that could weaken states’ and tribes’ authority to modify or deny f...",
-      "link": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection/",
-      "pubDate": "Wed, 30 Dec 2026 09:55:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "If 2026 was the year of living dangerously, 2027 looks like a straight choice between boom and bust | Larry Elliott",
-      "description": "&lt;p&gt;Investment in AI will continue to rise or the bubble will burst. With climate risks circling too, the threat of a global financial crisis is ...",
-      "link": "https://www.theguardian.com/commentisfree/2026/dec/30/2026-2027-boom-bust-investment-ai-climate-risks-global-financial-crisis",
-      "pubDate": "Wed, 30 Dec 2026 08:00:15 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/f81aae41981b225836446c5c640f77f2035315ef/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=94e1e8347de1d31548ab695bd09a7c6d"
-    },
-    {
-      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-      "description": "&lt;p&gt;Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;...",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-      "pubDate": "Wed, 30 Dec 2026 07:41:27 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=968fbcb410edca7b324be0ed99e7c34b"
-    },
-    {
-      "title": "How raising cows taught city school kids about their food",
-      "description": "How four city school teenagers raised calves and took them to the abattoir...",
-      "link": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 30 Dec 2026 07:25:07 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "What is the state of wildlife and nature in the West?",
-      "description": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers....",
-      "link": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 30 Dec 2026 06:20:43 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "'The space mission that's kept me awake at night'",
-      "description": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027....",
-      "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 30 Dec 2026 06:05:25 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "'The space mission that's kept me awake at night'",
-      "description": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027....",
-      "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Wed, 30 Dec 2026 06:05:25 GMT",
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
