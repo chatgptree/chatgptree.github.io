@@ -1,6 +1,87 @@
 {
-  "lastUpdated": "2027-01-01T00:15:19.652Z",
+  "lastUpdated": "2027-01-01T08:02:38.363Z",
   "articles": [
+    {
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "description": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day....",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 07:50:49 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Trust hopes to return wild beavers to county in 2027",
+      "description": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding....",
+      "link": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 07:14:50 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Could we fix the climate crisis by 2050? This is what it would take",
+      "description": "&lt;p&gt;Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? &lt;...",
+      "link": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+      "pubDate": "Fri, 01 Jan 2027 07:00:13 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/bd35f9fa173c12e2f1397009de9cd342ddeb7049/1911_0_5670_4536/master/5670.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=229a0c1466503147a63c6dcd1ab97364"
+    },
+    {
+      "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+      "description": "Some snow, ice and strong winds are in the forecast as people celebrate the new year....",
+      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 06:56:01 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Meteor shower to light up sky",
+      "description": "Meteor shower lights up sky...",
+      "link": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 06:39:03 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Meteor shower to light up sky",
+      "description": "Meteor shower lights up sky...",
+      "link": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 06:39:03 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "description": "&lt;p&gt;Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief&lt;/p&gt;&lt;p&gt;Decades of falling ele...",
+      "link": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+      "pubDate": "Fri, 01 Jan 2027 06:00:13 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/af8803afbd8543f46d9762a14b43d2b64e8dea6c/0_0_3483_2786/master/3483.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b53ca5a177a204a25a5d73a79e074e9d"
+    },
+    {
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "description": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding....",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 02:52:11 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning....",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Fri, 01 Jan 2027 02:43:08 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
     {
       "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
       "description": "&lt;p&gt;Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary&lt;/p&gt;&lt;p&gt;Donald Trump has ...",
@@ -24,15 +105,6 @@
       "description": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first...",
       "link": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Thu, 31 Dec 2026 19:11:20 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning....",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 18:59:27 GMT",
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
@@ -92,15 +164,6 @@
       "image": "https://i.guim.co.uk/img/media/01c7aeb7156ba4cc90266874ce6bd4fe309eade5/377_348_2065_1651/master/2065.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=316b2997dc56ec0c4b80f2e133da1eb5"
     },
     {
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "description": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year....",
-      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 12:34:04 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
       "title": "Yellow weather warning for icy surfaces across NI on NYE",
       "description": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday....",
       "link": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&amp;at_campaign=rss",
@@ -117,69 +180,6 @@
       "sourceName": "theguardian.com",
       "author": "",
       "image": "https://i.guim.co.uk/img/media/f05b0ed0b6dc1b16a9608313bc17df7f9fe8ca5d/315_0_2815_2252/master/2815.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=71cbf2ee9e0e4ea786aa749eb58340b4"
-    },
-    {
-      "title": "The Caviar Industry’s Criminal Underbelly",
-      "description": "At first, nothing seemed amiss when researchers from Romania’s state environmental protection agency approved permits to catch endangered sturgeons in...",
-      "link": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/",
-      "pubDate": "Thu, 31 Dec 2026 10:00:00 +0000",
-      "sourceName": "insideclimatenews.org",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Wildcats breed in English countryside for first time in more than a century",
-      "description": "&lt;p&gt;Kittens spotted in woods in Forest of Selwood in Somerset after landowners released 36 native animals into the wild&lt;/p&gt;&lt;p&gt;Wildcat...",
-      "link": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
-      "pubDate": "Thu, 31 Dec 2026 07:00:45 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/54bc10d359b2b498c2a77d95c224445bb1b62d14/0_227_1075_859/master/1075.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=23a4db666de0d6db54819222aa306270"
-    },
-    {
-      "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
-      "description": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland....",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 06:52:41 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Astronaut wants to inspire more girls into space",
-      "description": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030. ...",
-      "link": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 06:14:43 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "What hit the headlines in Sussex this year?",
-      "description": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026. ...",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 06:13:34 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "How heatwaves are causing mass fish deaths",
-      "description": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?\n...",
-      "link": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 06:10:39 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Rock dust could remove millions of tonnes of CO2 from UK every year",
-      "description": "&lt;p&gt;Several field trials are under way to explore potential of enhanced rock weathering for carbon storage&lt;/p&gt;&lt;p&gt;Enhanced rock weathe...",
-      "link": "https://www.theguardian.com/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture",
-      "pubDate": "Thu, 31 Dec 2026 06:00:44 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/f0fe2b1fbd1508484dd6492d030fc617fdcbe635/497_0_5021_4016/master/5021.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a9476ef8496ce02ba95e40d2f2690841"
     }
   ]
 }
