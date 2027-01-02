@@ -1,11 +1,56 @@
 {
-  "lastUpdated": "2027-01-02T05:52:40.739Z",
+  "lastUpdated": "2027-01-02T13:29:54.940Z",
   "articles": [
     {
       "title": "Storm Eric brings snow and ice for parts of the UK",
-      "description": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption....",
+      "description": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said....",
       "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Sat, 02 Jan 2027 03:28:08 GMT",
+      "pubDate": "Sat, 02 Jan 2027 11:21:44 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Can Plant-Based Meat Make a Comeback?",
+      "description": "When the plant-based meat company Beyond Meat first went public in 2019, investors went bonkers, sending shares of the start-up soaring.&#160; But wit...",
+      "link": "https://insideclimatenews.org/news/02012027/plant-based-meat-comeback/",
+      "pubDate": "Sat, 02 Jan 2027 10:00:00 +0000",
+      "sourceName": "insideclimatenews.org",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+      "description": "&lt;p&gt;UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis&lt;/p&gt;&lt;p&gt;A gl...",
+      "link": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+      "pubDate": "Sat, 02 Jan 2027 08:00:45 GMT",
+      "sourceName": "theguardian.com",
+      "author": "",
+      "image": "https://i.guim.co.uk/img/media/68b67e88d73d35b33c68746c6364d578f73bfd17/53_0_5509_4408/master/5509.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=786b67566b7beb6f97e3b06276a72bbf"
+    },
+    {
+      "title": "Four new year wildlife walks in Lincolnshire",
+      "description": "From coastal marshes to woodland trails, there are plenty of opportunities to spot winter wildlife.\n...",
+      "link": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 02 Jan 2027 07:25:34 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Turbulent times for farming and environment - but what's ahead?",
+      "description": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027....",
+      "link": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 02 Jan 2027 06:50:25 GMT",
+      "sourceName": "feeds.bbci.co.uk",
+      "author": "",
+      "image": "../images/header2.jpg"
+    },
+    {
+      "title": "Turbulent times for farming and environment - but what's ahead?",
+      "description": "After enduring a testing year, some of those in the sectors set out hopes and expectations for 2027....",
+      "link": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&amp;at_campaign=rss",
+      "pubDate": "Sat, 02 Jan 2027 06:50:25 GMT",
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
@@ -132,51 +177,6 @@
       "description": "Meteor shower lights up sky...",
       "link": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&amp;at_campaign=rss",
       "pubDate": "Fri, 01 Jan 2027 06:39:03 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Meteor shower to light up sky",
-      "description": "Meteor shower lights up sky...",
-      "link": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 01 Jan 2027 06:39:03 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
-      "description": "&lt;p&gt;Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief&lt;/p&gt;&lt;p&gt;Decades of falling ele...",
-      "link": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
-      "pubDate": "Fri, 01 Jan 2027 06:00:13 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/af8803afbd8543f46d9762a14b43d2b64e8dea6c/0_0_3483_2786/master/3483.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b53ca5a177a204a25a5d73a79e074e9d"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "description": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning....",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Fri, 01 Jan 2027 02:43:08 GMT",
-      "sourceName": "feeds.bbci.co.uk",
-      "author": "",
-      "image": "../images/header2.jpg"
-    },
-    {
-      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-      "description": "&lt;p&gt;Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary&lt;/p&gt;&lt;p&gt;Donald Trump has ...",
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-      "pubDate": "Thu, 31 Dec 2026 22:48:10 GMT",
-      "sourceName": "theguardian.com",
-      "author": "",
-      "image": "https://i.guim.co.uk/img/media/d4710e4953cf6e52e0279ba7f67cc04961243182/378_0_3333_2668/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=050f18d09936fd34e5d7c7d4848c5076"
-    },
-    {
-      "title": "BBC Inside Science",
-      "description": "What does 2027 have in store for science?...",
-      "link": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&amp;at_campaign=rss",
-      "pubDate": "Thu, 31 Dec 2026 21:00:00 GMT",
       "sourceName": "feeds.bbci.co.uk",
       "author": "",
       "image": "../images/header2.jpg"
